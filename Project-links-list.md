@@ -41,7 +41,7 @@
 ## Stream / generic streaming-protection.com
 
 	https://www.streaming-protection.com/sp/index.html
-	https://www.streaming-protection.com/sp/fe/index.html
+	https://www.streaming-protection.com/sp/fr/index.html
 	https://www.streaming-protection.com/sp/de/index.html
 	
 ---
