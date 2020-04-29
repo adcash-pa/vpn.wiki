@@ -1,11 +1,14 @@
 ## Browsing Security
 
 **macro setup**
+
     https://torrentprotection.com/bs/1/index.html?action=[clickid]&zone=[zone]&ip=[ip]
     https://torrentprotection.com/bs/2/index.html?action=[clickid]&zone=[zone]&ip=[ip]
     https://torrentprotection.com/bs/3/index.html?action=[clickid]&zone=[zone]&ip=[ip]
 
+
 **test links:**
+
     https://torrentprotection.com/bs/1/index.html?action=123&zone=777&ip=85.253.43.247
     https://torrentprotection.com/bs/2/index.html?action=123&zone=777&ip=85.253.43.247
     https://torrentprotection.com/bs/3/index.html?action=123&zone=777&ip=85.253.43.247
