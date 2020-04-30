@@ -15,7 +15,7 @@
 
 ## Jackpot City
 
-    https://casinosites.vip/jpc/index.html?action=[clickid]&region=[region]
+    https://casinosites.vip/jpc/index.html?action=[clickid]&city=[city]
 
 ## Party Poker
 
