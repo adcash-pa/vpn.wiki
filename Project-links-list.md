@@ -1,10 +1,10 @@
-## torrent9.pl VPN Express
+## torrent9.pl Ultra VPN
 
     https://torrentprotection.com/t9/index.html
     https://torrentprotection.com/t9/fr/index.html
     https://torrentprotection.com/t9/de/index.html
 
-## oxtorrent.com VPN Express
+## oxtorrent.com Ultra VPN
 
     https://torrentprotection.com/ox/index.html
     https://torrentprotection.com/ox/fr/index.html
