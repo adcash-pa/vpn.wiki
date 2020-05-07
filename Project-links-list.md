@@ -1,5 +1,10 @@
+## zooqle.com Ultra VPN
 
-## Jackpot City with [region
+    https://torrentprotection.com/zoo/index.html
+    https://torrentprotection.com/zoo/fr/index.html
+    https://torrentprotection.com/zoo/de/index.html
+
+## Jackpot City with [region]
 
     https://casinosites.vip/jpcr/index.html?action=[clickid]&region=[region]
 
