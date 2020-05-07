@@ -1,3 +1,9 @@
+## yify-torrent.cc Ultra VPN
+
+    https://torrentprotection.com/yify/index.html
+    https://torrentprotection.com/yify/fr/index.html
+    https://torrentprotection.com/yify/de/index.html
+
 ## zooqle.com Ultra VPN
 
     https://torrentprotection.com/zoo/index.html
