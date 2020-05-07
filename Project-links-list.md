@@ -1,7 +1,7 @@
 
 ## Jackpot City with [region
 
-    https://casinosites.vip/jpcr/index.html?action=[clickid]&region=[city]
+    https://casinosites.vip/jpcr/index.html?action=[clickid]&region=[region]
 
 ## torrent9.pl Ultra VPN
 
