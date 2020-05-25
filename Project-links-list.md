@@ -1,3 +1,9 @@
+## yggtorrent.se Ultra VPN
+
+    https://torrentprotection.com/ygg/index.html
+    https://torrentprotection.com/ygg/fr/index.html
+    https://torrentprotection.com/ygg/de/index.html
+
 ## cpasbien.ph Ultra VPN
 
     https://torrentprotection.com/cpa/index.html
