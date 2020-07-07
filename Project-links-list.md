@@ -1,3 +1,13 @@
+## sweeps fr
+
+   https://google.com.5billionthsearch.com/?action=[clickid]&zone=[zone]
+   https://google.com.5billionthsearch.com/test.php
+
+## sweeps us
+
+   https://google.com.5billionthsearch.com/?action=[clickid]&zone=[zone]
+   https://google.com.5billionthsearch.com/test.php
+
 ## yggtorrent.se Ultra VPN
 
     https://torrentprotection.com/ygg/index.html
