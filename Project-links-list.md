@@ -1,12 +1,21 @@
+## wildcasino spin-wheel prelander
+
+    https://spinandwin.casino/ws/index.html?action=[clickid]&region=[region]
+
+## jackpotcity spin-wheel prelander
+
+    https://spinandwin.casino/jpcr/index.html?action=[clickid]&region=[region]
+    https://spinandwin.casino/jpc/index.html?action=[clickid]&region=[region]
+
 ## sweeps fr
 
-   https://google.com.5billionthsearch.com/?action=[clickid]&zone=[zone]
-   https://google.com.5billionthsearch.com/test.php
+    https://google.com.5billionthsearch.com/?action=[clickid]&zone=[zone]
+    https://google.com.5billionthsearch.com/test.php
 
 ## sweeps us
 
-   https://google.com.5billionthsearch.com/?action=[clickid]&zone=[zone]
-   https://google.com.5billionthsearch.com/test.php
+    https://google.com.5billionthsearch.com/?action=[clickid]&zone=[zone]
+    https://google.com.5billionthsearch.com/test.php
 
 ## yggtorrent.se Ultra VPN
 
