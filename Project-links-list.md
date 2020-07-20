@@ -1,3 +1,11 @@
+## yts-iteration
+
+    https://torrentprotection.com/yts/index.html?action=[clickid]&zone=[zone]&ip=[ip]&browser=[browser]&org=[org]&city=[city]&device_make=[device_make]&device_model=[device_model]&country=au&v=1
+    https://torrentprotection.com/yts/index.html?action=[clickid]&zone=[zone]&ip=[ip]&browser=[browser]&org=[org]&city=[city]&device_make=[device_make]&device_model=[device_model]&country=au&v=2
+    https://torrentprotection.com/yts/fr/index.html?action=[clickid]&zone=[zone]&ip=[ip]&browser=[browser]&org=[org]&city=[city]&device_make=[device_make]&device_model=[device_model]&country=au&v=1
+    https://torrentprotection.com/yts/fr/index.html?action=[clickid]&zone=[zone]&ip=[ip]&browser=[browser]&org=[org]&city=[city]&device_make=[device_make]&device_model=[device_model]&country=au&v=2
+
+
 ## wildcasino spin-wheel prelander
 
     https://spinandwin.casino/ws/index.html?action=[clickid]&region=[region]
