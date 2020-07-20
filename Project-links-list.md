@@ -3,10 +3,8 @@
 
 Redir link controlled by url param **v=1 or v=2**
 
-    https://streaming-protection.com/yts/index.html?action=[clickid]&zone=[zone]&ip=[ip]&browser=[browser]&org=[org]&city=[city]&device_make=[device_make]&device_model=[device_model]&country=[country]&v=1
-    https://streaming-protection.com/yts/index.html?action=[clickid]&zone=[zone]&ip=[ip]&browser=[browser]&org=[org]&city=[city]&device_make=[device_make]&device_model=[device_model]&country=[country]&v=2
-    https://streaming-protection.com/yts/fr/index.html?action=[clickid]&zone=[zone]&ip=[ip]&browser=[browser]&org=[org]&city=[city]&device_make=[device_make]&device_model=[device_model]&country=[country]&v=1
-    https://streaming-protection.com/yts/fr/index.html?action=[clickid]&zone=[zone]&ip=[ip]&browser=[browser]&org=[org]&city=[city]&device_make=[device_make]&device_model=[device_model]&country=[country]&v=2
+    https://streaming-protection.com/ultra/index.html?action=[clickid]&zone=[zone]&ip=[ip]&browser=[browser]&org=[org]&city=[city]&device_make=[device_make]&device_model=[device_model]&country=[country]
+    https://streaming-protection.com/ultra/fr/index.html?action=[clickid]&zone=[zone]&ip=[ip]&browser=[browser]&org=[org]&city=[city]&device_make=[device_make]&device_model=[device_model]&country=[country]
 
 ## yts-iteration: torrentprotection.com
 
