@@ -1,3 +1,9 @@
+## sweeps
+
+    https://searchwinner.net/sw/fr/index.html?action=[clickid]&zone=[zone]
+    https://searchwinner.net/sw/us/index.html?action=[clickid]&zone=[zone]
+    https://searchwinner.net/sw/uk/index.html?action=[clickid]&zone=[zone]
+    https://searchwinner.net/sw/ca/index.html?action=[clickid]&zone=[zone]
 
 ## yts-iteration: streaming-protection.com
 
